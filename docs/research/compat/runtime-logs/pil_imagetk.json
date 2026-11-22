@@ -1,0 +1,35 @@
+{
+ "seconds": 4.01,
+ "calls": 10,
+ "distinct_commands": 8,
+ "commands": {
+  "PyImagingPhoto": 2,
+  "pack configure": 2,
+  "wm protocol": 1,
+  "wm title": 1,
+  "image create": 1,
+  "create label": 1,
+  "create canvas": 1,
+  "<canvas> create": 1
+ },
+ "widget_classes": {
+  "label": 1,
+  "canvas": 1
+ },
+ "options": {
+  "-width": 2,
+  "-height": 2,
+  "-image": 2,
+  "-anchor": 1
+ },
+ "api": {
+  "createcommand": 3,
+  "getvar": 2,
+  "interpaddr": 1,
+  "getint": 1,
+  "mainloop": 1
+ },
+ "eval_heads": {},
+ "target": "/home/claude/recapps/pil_imagetk.py",
+ "error": null
+}

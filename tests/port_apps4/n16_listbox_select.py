@@ -1,0 +1,17 @@
+import tkinter as tk
+root = tk.Tk()
+frame = tk.Frame(root)
+frame.pack(fill="both", expand=True)
+lb = tk.Listbox(frame, selectmode=tk.EXTENDED, exportselection=False)
+sb = tk.Scrollbar(frame, orient="vertical", command=lb.yview)
+lb.config(yscrollcommand=sb.set)
+for i in range(30):
+    lb.insert(tk.END, f"Item {i}")
+lb.itemconfig(3, bg="yellow")
+lb.pack(side="left", fill="both", expand=True)
+sb.pack(side="right", fill="y")
+status = tk.Label(root, text="none")
+status.pack()
+lb.bind("<<ListboxSelect>>", lambda e: status.config(text=str(lb.curselection())))
+tk.Button(root, text="Delete", command=lambda: [lb.delete(i) for i in reversed(lb.curselection())]).pack()
+root.mainloop()

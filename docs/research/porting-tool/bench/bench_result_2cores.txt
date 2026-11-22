@@ -1,0 +1,136 @@
+{
+ "cpu": 2,
+ "pinned": 2,
+ "test_apps": {
+  "files": 33,
+  "median_ms": 29.207029000190232,
+  "max_ms": 106.49492199991073,
+  "ms_per_100_lines": 152.80604973109578,
+  "peak_mb_5_largest": [
+   [
+    "m2_timer.py",
+    45,
+    0.9
+   ],
+   [
+    "m4_notes_state.py",
+    50,
+    1.2
+   ],
+   [
+    "m1_class_form.py",
+    45,
+    1.2
+   ],
+   [
+    "unit_converter.py",
+    64,
+    1.5
+   ],
+   [
+    "classic_widgets.py",
+    69,
+    2.0
+   ]
+  ],
+  "output_growth_pct": 15.456989247311824,
+  "slowest": {
+   "file": "classic_widgets.py",
+   "lines": 69,
+   "ms": 106.49492199991073,
+   "peak_mb": 0.0,
+   "out_lines": 72,
+   "grade": "unsafe"
+  }
+ },
+ "porter_process_peak_rss_mb": 36.62109375,
+ "runtime": {
+  "n13_log_viewer": {
+   "tkinter": {
+    "startup_s": 0.05750253699989116,
+    "idle_cpu_pct": 0.012290666666666302,
+    "cpu_ms_per_frame": 0.10904026000000004,
+    "peak_rss_mb": 36.62109375
+   },
+   "ported_at_launch": {
+    "startup_s": 0.29291922600032194,
+    "idle_cpu_pct": 0.9346378333333331,
+    "idle_frames": 3,
+    "cpu_ms_per_frame": 6.30665356,
+    "peak_rss_mb": 125.63671875
+   },
+   "ported": {
+    "startup_s": 0.03185982300010437,
+    "idle_cpu_pct": 1.0291516333333333,
+    "idle_frames": 3,
+    "cpu_ms_per_frame": 6.302385345,
+    "peak_rss_mb": 115.15625
+   },
+   "hand": {
+    "startup_s": 0.024503199999799108,
+    "idle_cpu_pct": 1.0217288333333328,
+    "idle_frames": 3,
+    "cpu_ms_per_frame": 5.637595119999999,
+    "peak_rss_mb": 114.84765625
+   }
+  },
+  "n16_listbox_select": {
+   "tkinter": {
+    "startup_s": 0.07712164400027177,
+    "idle_cpu_pct": 0.010983900000000046,
+    "cpu_ms_per_frame": 0.09502053499999995,
+    "peak_rss_mb": 36.62109375
+   },
+   "ported_at_launch": {
+    "startup_s": 0.19942122700012987,
+    "idle_cpu_pct": 1.326015966666666,
+    "idle_frames": 3,
+    "cpu_ms_per_frame": 6.530505425,
+    "peak_rss_mb": 125.734375
+   },
+   "ported": {
+    "startup_s": 0.034809201000371104,
+    "idle_cpu_pct": 1.1821049333333333,
+    "idle_frames": 3,
+    "cpu_ms_per_frame": 6.359125829999999,
+    "peak_rss_mb": 115.18359375
+   },
+   "hand": {
+    "startup_s": 0.03483650199996191,
+    "idle_cpu_pct": 0.9844831333333331,
+    "idle_frames": 3,
+    "cpu_ms_per_frame": 5.710096835000001,
+    "peak_rss_mb": 114.59765625
+   }
+  },
+  "n14_canvas_dnd": {
+   "tkinter": {
+    "startup_s": 0.04309392600043793,
+    "idle_cpu_pct": 0.011373033333333485,
+    "cpu_ms_per_frame": 0.11364062000000001,
+    "peak_rss_mb": 36.62109375
+   },
+   "ported_at_launch": {
+    "startup_s": 0.2880596800000603,
+    "idle_cpu_pct": 1.1017994333333319,
+    "idle_frames": 3,
+    "cpu_ms_per_frame": 6.133175664999999,
+    "peak_rss_mb": 126.09375
+   },
+   "ported": {
+    "startup_s": 0.041287269000349625,
+    "idle_cpu_pct": 1.1074476666666666,
+    "idle_frames": 3,
+    "cpu_ms_per_frame": 5.804292290000001,
+    "peak_rss_mb": 114.96875
+   },
+   "hand": {
+    "startup_s": 0.0299391389999073,
+    "idle_cpu_pct": 0.9563422666666668,
+    "idle_frames": 3,
+    "cpu_ms_per_frame": 5.431657394999999,
+    "peak_rss_mb": 114.49609375
+   }
+  }
+ }
+}

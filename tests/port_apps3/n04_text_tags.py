@@ -1,0 +1,12 @@
+import tkinter as tk
+root = tk.Tk()
+t = tk.Text(root, height=6, wrap="word")
+t.pack(fill="both", expand=True)
+t.tag_configure("warn", foreground="red", font=("Arial", 10, "bold"))
+t.insert("end", "Normal line\n")
+t.insert("end", "Warning line\n", "warn")
+sb = tk.Scrollbar(root, command=t.yview)
+t.config(yscrollcommand=sb.set, state="disabled")
+t.config(state="normal")
+t.insert("1.0", "Header\n")
+root.mainloop()

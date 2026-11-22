@@ -1,0 +1,30 @@
+22:55:03 INFO    porting /home/claude/tk4k/docs/research/porting-tool/examples/classic_widgets.py -> /home/claude/tk4k/docs/research/porting-tool/examples/classic_widgets_tk4k.py
+22:55:03 WARNING todo line 21: Spinbox is not in TK 4K yet: `people` replaced by a placeholder
+22:55:03 ERROR   [todo] Spinbox people (original line 21)
+22:55:03 WARNING todo line 29: Radiobutton is not in TK 4K yet: anonymous widget replaced by a placeholder
+22:55:03 ERROR   [todo] Radiobutton (original line 29)
+22:55:03 WARNING todo line 30: Radiobutton is not in TK 4K yet: anonymous widget replaced by a placeholder
+22:55:03 ERROR   [todo] Radiobutton (original line 30)
+22:55:03 WARNING todo line 52: Listbox is not in TK 4K yet: `history` replaced by a placeholder
+22:55:03 ERROR   [todo] Listbox history (original line 52)
+22:55:03 WARNING todo line 53: Scrollbar is not in TK 4K yet: `sb` replaced by a placeholder
+22:55:03 ERROR   [todo] Scrollbar sb (original line 53)
+22:55:03 WARNING todo line 57: Menu is not in TK 4K yet: `menubar` replaced by a placeholder
+22:55:03 ERROR   [todo] Menu menubar (original line 57)
+22:55:03 WARNING todo line 58: Menu is not in TK 4K yet: `m` replaced by a placeholder
+22:55:03 ERROR   [todo] Menu m (original line 58)
+22:55:03 INFO    approx line 58: m: parent 'menubar' is not a TK 4K container; moved to the window
+22:55:03 INFO    approx line 10: pack fill= approximated (TK 4K rows/columns size children themselves)
+22:55:03 INFO    approx line 50: pack fill= approximated (TK 4K rows/columns size children themselves)
+22:55:03 INFO    approx line 50: pack expand= approximated (TK 4K rows/columns size children themselves)
+22:55:03 INFO    approx line 9: Label option font= dropped (TK 4K theme decides)
+22:55:03 INFO    approx line 32: Label option font= dropped (TK 4K theme decides)
+22:55:03 INFO    approx line 52: pack fill= approximated (TK 4K rows/columns size children themselves)
+22:55:03 INFO    approx line 52: pack expand= approximated (TK 4K rows/columns size children themselves)
+22:55:03 INFO    approx line 53: pack fill= approximated (TK 4K rows/columns size children themselves)
+22:55:03 INFO    approx line 53: bottom/right-packed widgets come after the others; not pinned to the far edge yet
+22:55:03 INFO    approx line 39: messagebox.showerror became a toast (it no longer waits for OK)
+22:55:03 INFO    approx line ?: bill.insert(...) became a full text assignment
+22:55:03 WARNING todo line 62: root.config(...) is not supported yet: replaced by ui.unsupported(...)
+22:55:03 ERROR   [todo] root.config(...) (original line 62)
+22:55:03 INFO    grade unsafe, 20 translated, 8 todo, 12 approximations, 0.14s

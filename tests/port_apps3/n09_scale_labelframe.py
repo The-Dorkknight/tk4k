@@ -1,0 +1,10 @@
+import tkinter as tk
+root = tk.Tk()
+lf = tk.LabelFrame(root, text="Brightness", padx=10, pady=10)
+lf.grid(row=0, column=0, padx=8, pady=8, sticky="nsew")
+s = tk.Scale(lf, from_=0, to=1, resolution=0.1, tickinterval=0.5, orient="horizontal", length=200)
+s.grid(row=0, column=0)
+tk.Label(lf, text="level").grid(row=1, column=0)
+root.columnconfigure(0, weight=1)
+root.rowconfigure(0, weight=1)
+root.mainloop()

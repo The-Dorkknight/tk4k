@@ -1,0 +1,37 @@
+{
+ "tk4k": "0.2.0",
+ "source": "/home/claude/tk4k/docs/research/porting-tool/examples/unit_converter.py",
+ "grade": "review",
+ "translated_items": 17,
+ "todo": 0,
+ "approximations": 5,
+ "error": null,
+ "notes": [
+  {
+   "level": "approx",
+   "line": 14,
+   "msg": "pack fill= approximated (TK 4K rows/columns size children themselves)"
+  },
+  {
+   "level": "approx",
+   "line": 31,
+   "msg": "pack fill= approximated (TK 4K rows/columns size children themselves)"
+  },
+  {
+   "level": "approx",
+   "line": 31,
+   "msg": "bottom/right-packed widgets come after the others; not pinned to the far edge yet"
+  },
+  {
+   "level": "approx",
+   "line": 11,
+   "msg": "Label option font= dropped (TK 4K theme decides)"
+  },
+  {
+   "level": "approx",
+   "line": 39,
+   "msg": "messagebox.showerror became a toast (it no longer waits for OK)"
+  }
+ ],
+ "report": "TK4K1-PDNB3TCLBKACAFCG4G67YYYHFEMHRNYSCGJJO4FCOIYQXRF564MB56BYDUG2IFL4FEQJYKOWNXH2TMKUCYUFJEDRZ3UNSWIFAYW2XQQN5I4MJB5XEHOCEX47ZQQYHJX7ET4TK5UMA4PRSHCO"
+}

@@ -1,0 +1,29 @@
+# Builds and tests wheels for Windows, macOS (Apple silicon + Intel) and Linux.
+# NOT RUN YET: this file was written alongside the first release and has never executed on GitHub.
+# Expect to fix small things on the first run (Linux needs the X11/Wayland dev packages for SDL).
+name: wheels
+on:
+  push: { tags: ["v*"] }
+  workflow_dispatch:
+jobs:
+  wheels:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest, macos-13]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pypa/cibuildwheel@v2.21
+        env:
+          CIBW_BUILD: "cp39-* cp310-* cp311-* cp312-*"
+          CIBW_SKIP: "*-musllinux_* *-win32 *_i686"
+          CIBW_BEFORE_ALL_LINUX: >
+            yum install -y libX11-devel libXext-devel libXcursor-devel libXi-devel libXrandr-devel
+            libXfixes-devel libXScrnSaver-devel libxkbcommon-devel wayland-devel mesa-libEGL-devel
+            mesa-libGL-devel dbus-devel libudev-devel
+          CIBW_TEST_REQUIRES: pytest pillow
+          CIBW_TEST_COMMAND: "python -m pytest {project}/tests/test_tk4k.py -q"
+          CIBW_TEST_ENVIRONMENT: "SDL_VIDEODRIVER=dummy TK4K_RENDERER=software"
+      - uses: actions/upload-artifact@v4
+        with: { name: "wheels-${{ matrix.os }}", path: wheelhouse/*.whl }

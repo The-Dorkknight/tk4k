@@ -1,0 +1,20 @@
+import tkinter as tk
+root = tk.Tk()
+log = tk.Text(root, height=10, width=50)
+log.pack(fill="both", expand=True)
+log.tag_config("ERROR", foreground="red")
+log.tag_config("WARN", foreground="orange", background="#222222")
+log.tag_config("hl", underline=True)
+def add(level, msg):
+    log.config(state="normal")
+    log.insert("end", f"[{level}] {msg}\n", level)
+    log.see("end")
+    log.config(state="disabled")
+for i in range(3):
+    add("INFO", f"step {i}")
+add("WARN", "disk nearly full")
+add("ERROR", "could not write file")
+log.config(state="normal")
+log.tag_add("hl", "2.0", "2.5")
+log.config(state="disabled")
+root.mainloop()

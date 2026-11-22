@@ -1,0 +1,7 @@
+22:55:02 INFO    porting /home/claude/tk4k/docs/research/porting-tool/examples/unit_converter.py -> /home/claude/tk4k/docs/research/porting-tool/examples/unit_converter_tk4k.py
+22:55:03 INFO    approx line 14: pack fill= approximated (TK 4K rows/columns size children themselves)
+22:55:03 INFO    approx line 31: pack fill= approximated (TK 4K rows/columns size children themselves)
+22:55:03 INFO    approx line 31: bottom/right-packed widgets come after the others; not pinned to the far edge yet
+22:55:03 INFO    approx line 11: Label option font= dropped (TK 4K theme decides)
+22:55:03 INFO    approx line 39: messagebox.showerror became a toast (it no longer waits for OK)
+22:55:03 INFO    grade review, 17 translated, 0 todo, 5 approximations, 0.07s

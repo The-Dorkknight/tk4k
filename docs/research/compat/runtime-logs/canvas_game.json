@@ -1,0 +1,45 @@
+{
+ "seconds": 4.01,
+ "calls": 3920,
+ "distinct_commands": 12,
+ "commands": {
+  "<canvas> coords": 1755,
+  "<canvas> move": 1560,
+  "<canvas> find": 195,
+  "<canvas> itemconfigure": 195,
+  "after 16": 195,
+  "<canvas> create": 12,
+  "bind": 3,
+  "wm protocol": 1,
+  "wm title": 1,
+  "create canvas": 1,
+  "pack configure": 1,
+  "<canvas> bind": 1
+ },
+ "widget_classes": {
+  "canvas": 1
+ },
+ "options": {
+  "-text": 196,
+  "-fill": 12,
+  "-width": 1,
+  "-height": 1,
+  "-bg": 1,
+  "-highlightthickness": 1,
+  "-anchor": 1,
+  "-font": 1,
+  "-dash": 1
+ },
+ "api": {
+  "getdouble": 7020,
+  "splitlist": 1950,
+  "getint": 207,
+  "createcommand": 202,
+  "deletecommand": 194,
+  "getvar": 2,
+  "mainloop": 1
+ },
+ "eval_heads": {},
+ "target": "/home/claude/recapps/canvas_game.py",
+ "error": null
+}

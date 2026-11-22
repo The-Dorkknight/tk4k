@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>TK 4K: the blank-et for another 2000 years of patches</title>
+<style>
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+:root { --blue:#2f6feb; --ink:#1d2129; --dim:#5d6575; --soft:#eef3ff; --sun:#ffd23f; --mint:#18b985; --rose:#ff5d73; --card:#fff; }
+* { box-sizing: border-box; }
+body { font: 10.4pt/1.5 "Inter", "Helvetica Neue", Arial, sans-serif; color: var(--ink); margin: 0; }
+h1,h2,h3 { line-height: 1.15; margin: 0 0 .4em; }
+h2 { font-size: 18pt; margin-top: 1.1em; border-bottom: 3px solid var(--sun); padding-bottom: .15em; display: block; width: fit-content; break-after: avoid; page-break-after: avoid; }
+h3 { font-size: 12pt; color: var(--blue); margin-top: .9em; }
+p { margin: .45em 0; }
+.cover { background: linear-gradient(135deg, #2f6feb 0%, #6a4cff 60%, #ff5d73 120%); color: #fff; border-radius: 14px; padding: 34mm 14mm 14mm 14mm; margin-bottom: 8mm; page-break-after: always; min-height: 250mm; position: relative; }
+.cover h1 { font-size: 64pt; letter-spacing: -1px; margin: 0; }
+.cover .quote { font-size: 15pt; max-width: 150mm; margin: 10mm 0; background: rgba(255,255,255,.14); padding: 6mm 7mm; border-radius: 10px; }
+.cover .meta { position: absolute; bottom: 12mm; left: 14mm; right: 14mm; font-size: 10pt; opacity: .95; }
+.pill { display:inline-block; background: var(--sun); color:#222; border-radius: 99px; padding: 1.2mm 4mm; font-weight: 700; font-size: 9.5pt; margin-right: 2mm; }
+.card { break-inside: avoid; background: var(--soft); border-left: 5px solid var(--blue); border-radius: 8px; padding: 3mm 4.5mm; margin: 3mm 0; }
+.card.sun { background:#fff8dc; border-color: var(--sun); } .card.mint { background:#e6f8f1; border-color: var(--mint); } .card.rose { background:#ffeef0; border-color: var(--rose); }
+.row { display: flex; gap: 6mm; align-items: flex-start; } .row > * { flex: 1; }
+img.shot { width: 100%; border-radius: 8px; border: 1px solid #d5dbe8; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+.cap { font-size: 8.8pt; color: var(--dim); margin-top: 1.5mm; }
+code, pre { font-family: "DejaVu Sans Mono", monospace; font-size: 9pt; } pre { background:#14161b; color:#e6e8ec; padding: 4mm; border-radius: 8px; overflow: hidden; }
+table { border-collapse: collapse; width: 100%; font-size: 9.3pt; margin: 2mm 0; } th { background: var(--blue); color:#fff; text-align:left; } td, th { padding: 1.6mm 2.4mm; border-bottom: 1px solid #dfe5f2; }
+tr:nth-child(even) td { background: #f6f8fd; }
+.bar { height: 5.2mm; border-radius: 3px; display:inline-block; vertical-align: middle; }
+.small { font-size: 9pt; color: var(--dim); }
+.pb { page-break-before: always; }
+ul { margin: .3em 0 .3em 1.2em; padding: 0; } li { margin: .15em 0; }
+.tag { font-size: 8.5pt; font-weight:700; padding: .4mm 2mm; border-radius: 4px; color:#fff; } .t-ok{background:var(--mint)} .t-no{background:var(--rose)} .t-maybe{background:#e79a00}
+</style></head><body>
+
+<div class="cover">
+  <div class="pill">v0.2.0 alpha</div><div class="pill">Apache-2.0</div><div class="pill">~0% CPU when idle</div>
+  <h1>TK 4K</h1>
+  <p style="font-size:17pt;margin-top:2mm">A small, modern, Tk-shaped GUI toolkit for Python</p>
+  <div class="quote">Tk has been around for exactly 2000 years and has more patches than a quilt factory.<br>
+  <b>TK 4K is the new blank-et, ready for another 2000 years of patches.</b></div>
+  <p>Part paper, part defensive publication, part love letter to the people who kept Tk alive.</p>
+  <div class="meta">Matthew Armstrong &middot; project started 2026-11-20 15:39 &middot; paper updated 2026-11-21 (v0.2.0: the port tool is built, and it never deletes anything)<br>
+  github.com/The-Dorkknight/tk4k</div>
+</div>
+
+<h2>1. The itch</h2>
+<p>Tk is everywhere because it is <i>already there</i>: it ships with Python and weighs a few megabytes. But it looks like 1995, styling it is a puzzle, and on some Linux systems (the immutable kind, like Bazzite) the Tk part simply isn't installed and can't be added the normal way.</p>
+<p>Fancier toolkits fix the looks and bring a different problem: size. A full Qt install runs to hundreds of megabytes, which is hard to justify for a tool that has one button. The question that started this project was: <b>can something be as easy as Tk, look modern, install with one <code>pip</code> command, and cost almost nothing when it is just sitting there?</b></p>
+<div class="card">The answer turned out to be: yes, with a very small native core (SDL3 + Dear ImGui), a Python layer shaped like Tk's good ideas, and one rule: <b>if nothing happened, don't draw.</b></div>
+
+<h2>2. The idea in one picture</h2>
+<figure style="break-inside:avoid;margin:0"><svg viewBox="0 0 760 250" width="100%" role="img" aria-label="architecture">
+ <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2f6feb"/></marker></defs>
+ <rect x="5" y="20" width="215" height="200" rx="12" fill="#eef3ff" stroke="#2f6feb" stroke-width="2"/>
+ <text x="112" y="46" text-anchor="middle" font-weight="700" fill="#2f6feb" font-size="15">Your code</text>
+ <text x="20" y="82" font-family="monospace" font-size="12">with ui.Window() as win:</text>
+ <text x="20" y="102" font-family="monospace" font-size="12">    ui.Label("Hi")</text>
+ <text x="20" y="122" font-family="monospace" font-size="12">    ui.Button("Go", on_click=f)</text>
+ <text x="20" y="142" font-family="monospace" font-size="12">win.run()</text>
+ <text x="112" y="196" text-anchor="middle" font-size="12" fill="#5d6575">feels like Tk, in 20 lines</text>
+ <rect x="270" y="20" width="215" height="200" rx="12" fill="#fff8dc" stroke="#e0a800" stroke-width="2"/>
+ <text x="377" y="46" text-anchor="middle" font-weight="700" fill="#a67800" font-size="15">tk4k (Python)</text>
+ <text x="377" y="86" text-anchor="middle" font-size="12.5">retained widget tree</text>
+ <text x="377" y="108" text-anchor="middle" font-size="12.5">Var &#183; after() &#183; post()</text>
+ <text x="377" y="130" text-anchor="middle" font-size="12.5">callbacks run AFTER the frame</text>
+ <text x="377" y="152" text-anchor="middle" font-size="12.5">themes &#183; layout &#183; toasts</text>
+ <text x="377" y="196" text-anchor="middle" font-size="12" fill="#5d6575">all the policy, easy to change</text>
+ <rect x="535" y="20" width="220" height="200" rx="12" fill="#e6f8f1" stroke="#18b985" stroke-width="2"/>
+ <text x="645" y="46" text-anchor="middle" font-weight="700" fill="#0c7d58" font-size="15">core (C++, ~500 lines)</text>
+ <text x="645" y="86" text-anchor="middle" font-size="12.5">SDL3 window + input</text>
+ <text x="645" y="108" text-anchor="middle" font-size="12.5">Dear ImGui draws widgets</text>
+ <text x="645" y="130" text-anchor="middle" font-size="12.5">GPU if present, else software</text>
+ <text x="645" y="152" text-anchor="middle" font-size="12.5">sleeps in the OS when idle</text>
+ <text x="645" y="196" text-anchor="middle" font-size="12" fill="#5d6575">tiny, rarely changes</text>
+ <line x1="222" y1="120" x2="266" y2="120" stroke="#2f6feb" stroke-width="3" marker-end="url(#a)"/>
+ <line x1="487" y1="120" x2="531" y2="120" stroke="#2f6feb" stroke-width="3" marker-end="url(#a)"/>
+</svg>
+</figure><figure style="break-inside:avoid;margin:0;display:none"></figure><p class="cap" style="break-before:avoid">Figure 1. Three thin layers. Python holds the widgets you can inspect and change; the core only knows how to draw and sleep.</p>
+
+<h2 class="pb">3. The trick: a window that actually sleeps</h2>
+<p>Most immediate-mode GUI programs redraw sixty times a second whether or not anything changed, which is wonderful for games and wasteful for a settings dialog. TK 4K's loop does the opposite.</p>
+<figure style="break-inside:avoid;margin:0"><svg viewBox="0 0 760 190" width="100%" role="img" aria-label="frame timeline">
+ <text x="5" y="22" font-weight="700" font-size="13" fill="#ff5d73">Typical immediate-mode loop: a frame every 16 ms, always</text>
+ <g stroke="#ff5d73" stroke-width="2">
+ </g>
+ <g id="ticksA" stroke="#ff5d73" stroke-width="2">
+  <line x1="10" y1="40" x2="10" y2="70"/><line x1="26" y1="40" x2="26" y2="70"/><line x1="42" y1="40" x2="42" y2="70"/><line x1="58" y1="40" x2="58" y2="70"/><line x1="74" y1="40" x2="74" y2="70"/><line x1="90" y1="40" x2="90" y2="70"/><line x1="106" y1="40" x2="106" y2="70"/><line x1="122" y1="40" x2="122" y2="70"/><line x1="138" y1="40" x2="138" y2="70"/><line x1="154" y1="40" x2="154" y2="70"/><line x1="170" y1="40" x2="170" y2="70"/><line x1="186" y1="40" x2="186" y2="70"/><line x1="202" y1="40" x2="202" y2="70"/><line x1="218" y1="40" x2="218" y2="70"/><line x1="234" y1="40" x2="234" y2="70"/><line x1="250" y1="40" x2="250" y2="70"/><line x1="266" y1="40" x2="266" y2="70"/><line x1="282" y1="40" x2="282" y2="70"/><line x1="298" y1="40" x2="298" y2="70"/><line x1="314" y1="40" x2="314" y2="70"/><line x1="330" y1="40" x2="330" y2="70"/><line x1="346" y1="40" x2="346" y2="70"/><line x1="362" y1="40" x2="362" y2="70"/><line x1="378" y1="40" x2="378" y2="70"/><line x1="394" y1="40" x2="394" y2="70"/><line x1="410" y1="40" x2="410" y2="70"/><line x1="426" y1="40" x2="426" y2="70"/><line x1="442" y1="40" x2="442" y2="70"/><line x1="458" y1="40" x2="458" y2="70"/><line x1="474" y1="40" x2="474" y2="70"/><line x1="490" y1="40" x2="490" y2="70"/><line x1="506" y1="40" x2="506" y2="70"/><line x1="522" y1="40" x2="522" y2="70"/><line x1="538" y1="40" x2="538" y2="70"/><line x1="554" y1="40" x2="554" y2="70"/><line x1="570" y1="40" x2="570" y2="70"/><line x1="586" y1="40" x2="586" y2="70"/><line x1="602" y1="40" x2="602" y2="70"/><line x1="618" y1="40" x2="618" y2="70"/><line x1="634" y1="40" x2="634" y2="70"/><line x1="650" y1="40" x2="650" y2="70"/><line x1="666" y1="40" x2="666" y2="70"/><line x1="682" y1="40" x2="682" y2="70"/><line x1="698" y1="40" x2="698" y2="70"/><line x1="714" y1="40" x2="714" y2="70"/><line x1="730" y1="40" x2="730" y2="70"/><line x1="746" y1="40" x2="746" y2="70"/>
+ </g>
+ <text x="5" y="108" font-weight="700" font-size="13" fill="#0c7d58">TK 4K: frames only after something happens (click, key, timer, thread)</text>
+ <g stroke="#18b985" stroke-width="3">
+  <line x1="120" y1="126" x2="120" y2="156"/><line x1="130" y1="126" x2="130" y2="156"/>
+  <line x1="300" y1="126" x2="300" y2="156"/><line x1="310" y1="126" x2="310" y2="156"/>
+  <line x1="318" y1="126" x2="318" y2="156"/><line x1="328" y1="126" x2="328" y2="156"/>
+  <line x1="560" y1="126" x2="560" y2="156"/><line x1="570" y1="126" x2="570" y2="156"/>
+ </g>
+ <text x="150" y="176" font-size="11.5" fill="#5d6575">&#8592; sleeping inside the OS (about 0% CPU) &#8594;</text>
+ <text x="118" y="120" font-size="11" fill="#0c7d58">click</text><text x="296" y="120" font-size="11" fill="#0c7d58">keys</text><text x="556" y="120" font-size="11" fill="#0c7d58">thread</text>
+</svg>
+</figure><p class="cap" style="break-before:avoid">Figure 2. Each input asks for two frames (the second lets hover and focus effects settle). A moving progress bar asks for one frame every 50 ms, and only while it is visible.</p>
+<div class="row">
+<div class="card mint"><b>Measured:</b> an idle window drew <b>2 frames in 4 seconds</b> and used <b>0.2&ndash;0.3% of one core</b> (X11, software GL). A moving bar costs 8&ndash;17% at 20 frames/s, so animation is opt-in and stops when hidden.</div>
+<div class="card sun"><b>Why it matters:</b> an old laptop, a handheld on battery, or a helper tool that lives in the corner all day should cost nothing while you aren't touching it.</div>
+</div>
+
+<h2>4. Twelve lines</h2>
+<div class="row">
+<pre style="flex:1.25">import tk4k as ui
+
+name = ui.Var("")
+with ui.Window("Hello", size=(400, 200)) as win:
+    ui.Label("Your name:")
+    ui.Entry(var=name, hint="type here")
+    ui.Button(
+        "Greet", primary=True,
+        on_click=lambda: win.toast(
+            f"Hi {name.get() or 'there'}!"))
+win.run()</pre>
+<div><img class="shot" src="img/hello_dark.png" alt="hello world window"><div class="cap">The same program after typing a name and pressing Greet (real screenshot from the test harness).</div></div>
+</div>
+
+<h2 class="pb">5. The gallery</h2>
+<div class="row">
+ <div><img class="shot" src="img/demo_dark_job_about.png" alt="dark demo"><div class="cap">Dark theme. A background thread runs a job and reports "still working: 2s so far, about 4s left"; the button is greyed while it runs.</div></div>
+ <div><img class="shot" src="img/demo_light.png" alt="light demo"><div class="cap">Light theme, same code. Themes are one small dataclass of twelve colours.</div></div>
+</div>
+<p>Widgets in v0.1.0: Window, Row, Column, Grid, Label, Button, Entry (hint, password, read-only, Enter), Checkbox, Slider, Progress, Separator, Spacer, plus <code>Var</code> with <code>.trace</code>, <code>after()</code>, thread-safe <code>post()</code> and toasts.</p>
+
+<h2>6. The numbers (and the fine print)</h2>
+<div class="card rose"><b>Fine print first.</b> One Linux sandbox: 2 CPUs, a virtual X server, Mesa software GL. No real GPU, no Windows, no Mac, no 7th-generation Core i3. These are honest measurements of <i>this</i> machine, not promises about yours. <code>scripts/benchmark.py</code> reruns them anywhere.</div>
+<table>
+<tr><th>Case</th><th>Renderer</th><th>CPU (steady)</th><th>Frames / 4 s</th><th>Start to first frame</th></tr>
+<tr><td>Idle window</td><td>OpenGL ES (Mesa software)</td><td>0.20 %</td><td>2</td><td>0.10 s</td></tr>
+<tr><td>Idle window</td><td>SDL software</td><td>0.34 %</td><td>2</td><td>0.10 s</td></tr>
+<tr><td>Busy bar, 20 fps</td><td>OpenGL ES (Mesa software)</td><td>7.8 %</td><td>80</td><td>0.09 s</td></tr>
+<tr><td>Busy bar, 20 fps</td><td>SDL software</td><td>16.9 %</td><td>80</td><td>0.10 s</td></tr>
+<tr><td>Redraw at 60 fps, always</td><td>OpenGL ES (Mesa software)</td><td>20.1 %</td><td>239</td><td>&ndash;</td></tr>
+<tr><td>Redraw at 60 fps, always</td><td>SDL software</td><td>40.5 %</td><td>241</td><td>&ndash;</td></tr>
+</table>
+<p><b>CPU on the software renderer</b> (the slowest path here; bar lengths to scale, 100 mm = 40.5 %)</p>
+<div class="small">TK 4K, idle <span class="bar" style="width:1mm;background:#18b985"></span> 0.34 %</div>
+<div class="small">TK 4K, one animated bar (20 frames/s, only while visible) <span class="bar" style="width:41.7mm;background:#e79a00"></span> 16.9 %</div>
+<div class="small">A loop redrawing 60 frames/s all the time (what a typical ImGui loop does; measured with a test widget) <span class="bar" style="width:100mm;background:#ff5d73"></span> 40.5 %</div>
+<p class="small">Size: wheel 1.7 MB, compiled module 3.7 MB, bundled font 24 KB, no runtime dependencies. Memory: 117&ndash;121 MB peak under X11 here, mostly Mesa's software GL (55 MB of libLLVM) loaded by SDL; 23 MB with SDL's dummy driver. Reducing that is an open item.</p>
+
+<h2>7. Bugs that tried to ship</h2>
+<div class="card rose"><b>The wheel that lied.</b> The package was labelled "works on Python 3.12 and up" but contained a file built for exactly Python 3.13. It would have installed happily and then failed to import. Found by reading the file name inside the wheel; fixed with one missing word in the build file; verified on 3.12 and 3.13 from the same wheel.</div>
+<div class="card sun"><b>The Enter key that never was.</b> A single-line text box in Dear ImGui lets go of focus the instant you press Enter, so "is the box focused and Enter pressed?" is never true. The test caught it; the fix is "focused, or just un-focused".</div>
+<div class="card"><b>20 frames per second that were really 40.</b> Every wake-up asked for two frames, so a 50 ms animation drew twice per step. Animation now asks for one. CPU halved.</div>
+<div class="card mint"><b>The stale binary.</b> An old build sat next to the new one and Python happily imported the old one. Lesson: clean before you test.</div>
+
+<h2>8. Techniques published here (prior art)</h2>
+<p>These ideas are written down on 2026-11-20 so that anyone may use them. The code is Apache-2.0 (which includes a patent licence) and the author does not intend to patent anything in it.</p>
+<ol>
+<li><b>Idle-first event loop for an immediate-mode GUI in a scripting language.</b> Release the interpreter lock and block in the OS wait; request <i>n</i> frames according to the cause (input: 2, programmatic wake: 2, animation step: 1) using an atomic "frames wanted" counter plus a custom wake event so any thread can request a redraw.</li>
+<li><b>Retained scripting-language widget tree over an immediate-mode core,</b> walked by one draw callback per frame; user callbacks are queued and run only after the frame, so they may freely change the tree.</li>
+<li><b>Frame-balanced error handling:</b> exceptions raised while drawing are caught, the frame is finished so begin/end stacks stay balanced, and the error is re-raised afterwards.</li>
+<li><b>Per-widget opt-in animation:</b> a widget sets "I need another frame in <i>t</i> ms" while drawing; the window turns that into a timer. Nothing else ever redraws on its own.</li>
+<li><b>Renderer ladder:</b> use the platform's best SDL renderer; fall back to the software renderer; allow forcing it by environment variable. Same code path everywhere.</li>
+<li><b>Screen-less testing:</b> inject mouse, key and text events straight into the GUI's input queue, step frames explicitly, read pixels back from the renderer for screenshots.</li>
+</ol>
+
+<h2>9. Honest status and what's next</h2>
+<table>
+<tr><th>Area</th><th>Status</th></tr>
+<tr><td>Linux, X11 and screen-less</td><td><span class="tag t-ok">TESTED</span> 22 tests pass on Python 3.12 and 3.13 from the installed wheel; Linux launcher tested end to end</td></tr>
+<tr><td>tk4k.classic (old apps, new look)</td><td><span class="tag t-ok">TESTED</span> on Tk 9.0, 9 programs, 8 tests; <span class="tag t-maybe">UNTESTED</span> on Tk 8.6 (Mint)</td></tr>
+<tr><td>Windows, macOS (incl. high-DPI)</td><td><span class="tag t-maybe">WRITTEN, NOT RUN</span> launchers and a CI file exist; nobody has run them yet</td></tr>
+<tr><td>Real GPU, Wayland, input methods</td><td><span class="tag t-maybe">UNTESTED</span></td></tr>
+<tr><td>7th-gen Core i3</td><td><span class="tag t-maybe">NOT MEASURED</span> the project's own bar; needs a real machine</td></tr>
+<tr><td>Screen readers</td><td><span class="tag t-no">NONE YET</span> planned for M4; it is hard</td></tr>
+<tr><td>Combobox, menus, dialogs, tabs, tables, canvas, text editor</td><td><span class="tag t-no">NOT YET</span> milestones M1&ndash;M4</td></tr>
+</table>
+<p><b>Roadmap.</b> M1 (a few weekends): combobox, radio, menus, native dialogs, tooltips, Windows/macOS wheels. M2 (a few months, part-time): tabs, lists, tables, splitters, a basic canvas. M3: docs site and a real app ported as proof. M4: multi-line text, screen-reader support, maybe a tkinter compatibility shim.</p>
+
+<h2>10. Next: old tkinter apps, unchanged</h2>
+<p>The question after v0.1.0 was: can existing tkinter programs run on TK 4K without being rewritten? Instead of guessing, the tkinter code of 13 open-source projects was <b>scanned</b> (482 files) and 8 programs were <b>recorded</b> under real Tk, logging every command tkinter sends to it.</p>
+<div class="row">
+<div class="card"><b>Every tkinter call is a Tk command.</b> tkinter is a thin Python layer that turns <code>Button(text="Hi")</code> into <code>button .!button -text Hi</code> and hands it to a small C module, <code>_tkinter</code>. Replace that one module and CPython's own tkinter, ttk, messagebox and turtle code come along for free.</div>
+<div class="card mint"><b>It works.</b> A 170-line Python stand-in for <code>_tkinter</code> ran CPython's <i>unmodified</i> tkinter: buttons, options, <code>StringVar</code> traces, callbacks, timers, pack and grid, with no Tcl or Tk installed at all.</div>
+</div>
+<figure style="break-inside:avoid;margin:0">
+<svg viewBox="0 0 760 270" width="100%" role="img" aria-label="build ladder">
+ <text x="5" y="18" font-weight="700" font-size="14" fill="#1d2129">The ladder: Tk commands needed to run each recorded app</text>
+ <g font-size="12">
+  <rect x="150" y="34" width="27" height="20" rx="4" fill="#18b985"/><text x="5" y="49">canvas game</text><text x="183" y="49" fill="#5d6575">12</text>
+  <rect x="150" y="60" width="76" height="20" rx="4" fill="#18b985"/><text x="5" y="75">+ turtle</text><text x="232" y="75" fill="#5d6575">34</text>
+  <rect x="150" y="86" width="120" height="20" rx="4" fill="#2f6feb"/><text x="5" y="101">+ matplotlib in Tk</text><text x="276" y="101" fill="#5d6575">54</text>
+  <rect x="150" y="112" width="160" height="20" rx="4" fill="#2f6feb"/><text x="5" y="127">+ turtledemo</text><text x="316" y="127" fill="#5d6575">72</text>
+  <rect x="150" y="138" width="212" height="20" rx="4" fill="#2f6feb"/><text x="5" y="153">+ data-entry form</text><text x="368" y="153" fill="#5d6575">95</text>
+  <rect x="150" y="164" width="261" height="20" rx="4" fill="#e79a00"/><text x="5" y="179">+ CustomTkinter app</text><text x="417" y="179" fill="#5d6575">117</text>
+  <rect x="150" y="190" width="334" height="20" rx="4" fill="#ff5d73"/><text x="5" y="205">+ IDLE (start-up)</text><text x="490" y="205" fill="#5d6575">150</text>
+  <rect x="150" y="216" width="403" height="20" rx="4" fill="#ff5d73"/><text x="5" y="231">+ ttkbootstrap app</text><text x="559" y="231" fill="#5d6575">181</text>
+ </g>
+ <text x="150" y="258" font-size="11" fill="#5d6575">Bar length = running total of distinct Tk commands (measured with real Tk 9.0, 4 s from start-up).</text>
+</svg></figure>
+<p class="cap" style="break-before:avoid">Figure 3. Building in "most popular command first" order runs no app at all until about 100 commands exist. Building app by app gives a working program at every step.</p>
+<div class="row">
+<div class="card sun"><b>Found along the way.</b> No recorded app used Tcl <code>eval</code>. CustomTkinter draws on Canvas (26 canvases in one small window), so Canvas quality decides it. PIL and matplotlib reach past tkinter into Tk's C API and will need small adapters. CPython ships 874 tkinter tests: a ready-made yardstick.</div>
+<div class="card rose"><b>Honest scale.</b> Hobby tools, plots, turtle and CustomTkinter apps: roughly 6&ndash;9 months part-time. IDLE-class editors (the Text widget): 12&ndash;18 months. Full plan: <code>docs/COMPAT_PLAN.md</code>.</div>
+</div>
+
+<h2 class="pb">11. The shortcut: a prettier Tk, today</h2>
+<p>Re-creating Tk is a long road. The cheaper idea: let <b>real Tk</b> do the awkward, fundamental work (layout, text, canvas, thirty years of edge cases) and change only how it <i>looks</i>, through hooks Tk already has. <code>python -m tk4k.classic oldapp.py</code> runs an app unchanged with TK 4K's colours, rounded ttk widgets and a real font.</p>
+<img class="shot" src="img/classic_widgets_compare.png" alt="plain Tk vs tk4k.classic dark and light vs sv-ttk" style="border:none;box-shadow:none">
+<p class="cap">Figure 4. The same unmodified beginner app: plain Tk, tk4k.classic dark and light, and sv-ttk dark (which needs a code change and here fell back to a bitmap font).</p>
+<img class="shot" src="img/classic_form_compare.png" alt="ttk form plain vs skinned" style="border:none;box-shadow:none">
+<p class="cap">Figure 5. A ttk notebook form, plain and skinned in both modes. Rounded buttons and fields are drawn as tiny PNGs by 40 lines of Python at start-up (10 images in 4 ms).</p>
+<div class="row">
+<div class="card mint"><b>Cheap.</b> +25&ndash;40 ms at start-up, +1&ndash;2 MB, idle CPU unchanged, across 9 programs (IDLE, matplotlib, turtle, a canvas game, CustomTkinter, ttkbootstrap...). Colours an app chose itself still win; canvases are left alone.</div>
+<div class="card"><b>Bazzite too.</b> A 3.6 MB wheel (<code>tk4k_tk</code>) carries real Tcl/Tk 9 and tkinter for Pythons that have none. Tested on two Pythons without tkinter; tests pass, apps run.</div>
+</div>
+<div class="card rose"><b>Is it just a prettier Tk? Yes.</b> No Wayland-native windows, no GPU, no touch or controller input, no new widgets. And a humbling number: idle Tk used about 40 MB here, TK 4K native 117 MB (Mesa software GL). The skin is a bridge. The real upgrade is translating old apps into TK 4K apps (planned: <code>tk4k.port</code>), and making TK 4K genuinely lighter first.</div>
+<div class="card sun"><b>Bugs the tests caught before release:</b> a 0.5 s start-up cost (now 4 ms), a crash on Tcl-only interpreters (IDLE uses one), a second window left unskinned because Python reused an object id, and canvases darkened despite the docs saying otherwise.</div>
+
+<h2>12. Small core, parts on demand</h2>
+<p>The last idea, and the one the plan now follows: a <b>small, well-tested kernel</b> that answers tkinter's commands, with every odd corner of Tk shipped as a <b>module</b> that loads only when an app needs it. Anything still missing falls back to real Tk with the TK 4K skin, so no app is ever left stranded.</p>
+<figure style="break-inside:avoid;margin:0">
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="kernel and modules">
+ <rect x="150" y="10" width="460" height="38" rx="10" fill="#eef3ff" stroke="#2f6feb" stroke-width="2"/>
+ <text x="380" y="34" text-anchor="middle" font-size="13">legacy app &#8594; CPython&#8217;s own tkinter (unchanged)</text>
+ <line x1="380" y1="50" x2="380" y2="74" stroke="#2f6feb" stroke-width="3"/>
+ <rect x="80" y="76" width="600" height="96" rx="12" fill="#e6f8f1" stroke="#18b985" stroke-width="2"/>
+ <text x="380" y="98" text-anchor="middle" font-weight="700" font-size="14" fill="#0c7d58">KERNEL (always loaded, heavily tested)</text>
+ <text x="380" y="121" text-anchor="middle" font-size="12">command registry &#183; variables &#183; timers &#183; threads</text>
+ <text x="380" y="141" text-anchor="middle" font-size="12">pack &#183; grid &#183; place &#183; bindings &#183; options: <tspan font-weight="700">ported exactly from Tk&#8217;s C</tspan> (6,849 lines)</text>
+ <text x="380" y="161" text-anchor="middle" font-size="12">draws with the TK 4K core</text>
+ <g font-size="11.5" text-anchor="middle">
+  <rect x="20" y="200" width="100" height="44" rx="8" fill="#fff8dc" stroke="#e0a800"/><text x="70" y="219">core widgets</text><text x="70" y="235" fill="#5d6575">always</text>
+  <rect x="128" y="200" width="100" height="44" rx="8" fill="#fff8dc" stroke="#e0a800"/><text x="178" y="219">text-lite</text><text x="178" y="235" fill="#5d6575">on demand</text>
+  <rect x="236" y="200" width="100" height="44" rx="8" fill="#fff8dc" stroke="#e0a800"/><text x="286" y="219">canvas</text><text x="286" y="235" fill="#5d6575">on demand</text>
+  <rect x="344" y="200" width="100" height="44" rx="8" fill="#fff8dc" stroke="#e0a800"/><text x="394" y="219">images + PIL</text><text x="394" y="235" fill="#5d6575">on demand</text>
+  <rect x="452" y="200" width="100" height="44" rx="8" fill="#fff8dc" stroke="#e0a800"/><text x="502" y="219">ttk styles</text><text x="502" y="235" fill="#5d6575">on demand</text>
+  <rect x="560" y="200" width="90" height="44" rx="8" fill="#fff8dc" stroke="#e0a800"/><text x="605" y="219">tiny Tcl</text><text x="605" y="235" fill="#5d6575">on demand</text>
+  <rect x="658" y="200" width="96" height="44" rx="8" fill="#ffeef0" stroke="#ff5d73"/><text x="706" y="219">real Tk</text><text x="706" y="235" fill="#5d6575">fallback</text>
+ </g>
+ <g stroke="#e0a800" stroke-width="2"><line x1="70" y1="198" x2="70" y2="174"/><line x1="178" y1="198" x2="178" y2="174"/><line x1="286" y1="198" x2="286" y2="174"/><line x1="394" y1="198" x2="394" y2="174"/><line x1="502" y1="198" x2="502" y2="174"/><line x1="605" y1="198" x2="605" y2="174"/></g>
+ <line x1="706" y1="198" x2="680" y2="150" stroke="#ff5d73" stroke-width="2" stroke-dasharray="5 3"/>
+ <text x="380" y="276" text-anchor="middle" font-size="11.5" fill="#5d6575">Modules plug into the kernel&#8217;s registry as drop-in plug-ins; an unknown command names its module or hands the app to the fallback.</text>
+</svg></figure>
+<p class="cap" style="break-before:avoid">Figure 6. Plan v3. Only the kernel and core widgets are needed for most small apps (about 3 months of part-time work); each module is built when a real app needs it.</p>
+<table>
+<tr><th>Hard part of Tk</th><th>Lines in Tk</th><th>What TK 4K does</th></tr>
+<tr><td>pack, grid, place, bindings, option database</td><td>6,849</td><td><span class="tag t-ok">PORT EXACTLY</span> small algorithms, Tk&#8217;s comments become the spec</td></tr>
+<tr><td>Text widget</td><td>15,380</td><td><span class="tag t-maybe">SUBSET</span> module seeded from IDLE&#8217;s own 307-line Python Text model</td></tr>
+<tr><td>Canvas</td><td>13,153</td><td><span class="tag t-maybe">SUBSET</span> Python item store on ImGui&#8217;s draw list</td></tr>
+<tr><td>ttk + Tk&#8217;s behaviour scripts</td><td>41,712</td><td><span class="tag t-maybe">MAP</span> styles onto TK 4K themes; behaviour comes from ImGui</td></tr>
+<tr><td>X11 platform layer</td><td>17,190</td><td><span class="tag t-no">NOT NEEDED</span> the TK 4K core replaces it</td></tr>
+</table>
+<div class="card sun"><b>Cheap pieces found:</b> IDLE&#8217;s pure-Python Text model (PSF), a maintained ImGui code editor (MIT), Jim Tcl (a 100&ndash;200 KB Tcl, BSD), SDL3&#8217;s native dialogs. <b>Not worth it:</b> porting Text/Canvas/ttk wholesale, Tk in WebAssembly, writing our own Tcl. And for one unusual app, porting the <i>app</i> is often cheaper than growing the toolkit.</div>
+
+<h2 class="pb">13. Can a tool do the porting?</h2>
+<p>Instead of making TK 4K pretend to be Tk forever, translate the app once. Matthew's question: does that need a tool, or a hand-made plug-in for every app? Answer: <b>one tool, with rules hand-crafted once per widget family</b>. Never per app.</p>
+<figure style="margin:0"><img src="img/port_compare.png" alt="original app on Tk, with the skin, and translated to TK 4K" style="width:100%;border-radius:10px"></figure>
+<p class="cap">Figure 7. One small tkinter app: unchanged on plain Tk, unchanged with tk4k.classic, and machine-translated into a real TK 4K app (grade &ldquo;review&rdquo;, 0 TODO lines). It runs: a test typed 42195, clicked Convert and got 42.20 km; bad input brings up a toast.</p>
+<div class="row">
+<div class="card mint"><b>How it works.</b> LibCST reads the code without losing comments. Rules are data (<code>command&rarr;on_click</code>, <code>from_&rarr;lo</code>, bar value &divide; maximum). <code>grid</code> becomes a Grid, and <code>pack</code>'s &ldquo;cavity&rdquo; becomes nested Rows and Columns. Anything it can't do is marked <code># TODO tk4k:</code>, and the file gets a grade: safe, review or unsafe.</div>
+<div class="card"><b>Prior art.</b> tk2ctk (GPL-3.0, idea borrowed, no code) converts to CustomTkinter, and tkupgrade (MIT) was never finished. Nothing else exists. Google's own studies of AI-assisted migrations found rules plus a model for the leftovers saved about half the time.</div>
+</div>
+<table>
+<tr><th>270 real tkinter files (8 app repos)</th><th>Files</th></tr>
+<tr><td>helper modules, no window of their own</td><td>155</td></tr>
+<tr><td>UI built in classes (<code>class App(tk.Frame)</code>)</td><td>68</td></tr>
+<tr><td>flat scripts the prototype handles</td><td>27 &rarr; <b>8 translate today</b></td></tr>
+<tr><td>window made in <code>main()</code> / <code>__main__</code></td><td>20 (easy next step)</td></tr>
+</table>
+<div class="card sun"><b>The surprise:</b> most real UI code is class-based, which a restructuring translator handles badly. The fix is tk2ctk's trick: <b>rename, don't restructure</b>. TK 4K's planned kernel ports pack and grid exactly, so a class-based app can keep its layout calls and only swap widget names. That gives two modes, <i>restructure</i> for scripts and <i>rename</i> for classes, plus placeholder widgets so the result always runs.</div>
+<h3>Built in 0.2.0: nothing is deleted, everything is logged</h3>
+<p>The first prototype commented out what it couldn't translate. That turned out to be a disaster: one commented-out line can delete a variable that three later lines need, and the app dies somewhere else with no hint why. So the rule is now: <b>never delete, always shout</b>.</p>
+<div class="row">
+<div class="card mint"><b>Placeholders.</b> A Spinbox, Listbox, Menu or Radiobutton becomes <code>ui.Placeholder</code>: a greyed box that answers <code>.get()</code> and swallows every other call. Any other tkinter call becomes <code>ui.unsupported()</code>, which returns a harmless null object. The translated app <i>runs</i>, and says what is missing.</div>
+<div class="card"><b>Three alarms.</b> A framed warning while translating. A log file, a start-up toast and an exit summary while running. And a <b>QR error report</b>: a short string (about 300 characters) you can scan from a screen or read out loud, which unpacks into the full list.</div>
+</div>
+<figure style="margin:0;display:flex;gap:14px;align-items:flex-start">
+<img src="img/port_placeholders.png" alt="the translated tip calculator, with greyed placeholder boxes" style="width:62%;border-radius:10px">
+<img src="img/port_qr_report.png" alt="QR error report" style="width:34%;border-radius:10px;background:#fff">
+</figure>
+<p class="cap">Figure 8. A tip calculator full of widgets TK 4K doesn't have. It still runs: typing 60 and pressing Calculate gives &ldquo;Each pays 67.20&rdquo; (the Spinbox placeholder answered 1), the toast counts 7 placeholders, and the QR picture (read back with a real QR reader) unpacks into the 8 things to look at.</p>
+<div class="card sun"><b>ErrCode.</b> The error-code plug-in uploaded alongside this build (3-digit codes, all-digit reports) is picked up automatically if it's installed: TK 4K registers codes 901&ndash;906 and the report becomes an ErrCode <code>EC2-</code> string. It is optional on purpose: ErrCode is non-commercial-licensed and TK 4K is Apache-2.0, so they stay separate.</div>
+<div class="card rose"><b>Honest status:</b> a working prototype for UIs built in straight-line code. Re-run on 265 real files it never crashed (0 failed), and all 27 flat scripts now produce output that compiles, up from 8 of 27, but only the two hand-made apps were actually run. Class-based apps are refused cleanly until the planned <i>rename</i> mode exists. Not yet tested: the Windows and macOS launchers, and scanning the QR with a phone. Next widgets: Text, Canvas, Menu, Notebook.</div>
+
+<h2 class="pb">14. The practical test: ErrCode, built in TK 4K</h2>
+<p>A toolkit nobody has used for a real window is a demo. So the first real customer is <b>ErrCode</b>, Matthew's error-code and QR logging plug-in.
+Its old window used tkinter's Text, Combobox, Treeview, Canvas and clipboard: five of the ten hardest components in section 13. Porting them
+by tool does not work yet (those are placeholders, by design), so TK 4K 0.3.0 gained the widgets instead: <code>TextArea</code>, <code>Dropdown</code>,
+<code>Table</code> (coloured rows), <code>QRView</code> (a QR matrix drawn natively), coloured <code>Label</code>s and clipboard calls.</p>
+<p>The result is a 330-line window with the same features as the old one, 14 headless tests (including real mouse and keyboard events) and a check that
+OpenCV can read the QR code back off the <i>rendered screen</i>. The test also found a real TK 4K bug: setting a theme before the window opened crashed the process.
+It is fixed and tested. Honest limits: no file dialogs yet (a typed path is used), block characters show as "?" because the bundled font lacks them,
+and only Linux was tried.</p>
+<img src="img/errcode_tk4k.png" style="width:100%;border-radius:8px" alt="ErrCode window built with TK 4K, dark theme">
+<h2 class="pb">15. Ten easy, ten hard</h2>
+<p>To test the porter honestly we wrote ten fresh, realistic tkinter apps (five easy: counter, converter, login, tip calculator, switches;
+five moderate: class-based form, stopwatch with <code>after()</code>, colour mixer, score keeper, pack-layout window). First pass: <b>5 ran, 3 crashed, 2 were skipped</b>.
+The lessons: class-based apps are the <i>normal</i> case, not the exception; code that builds widgets in loops needs the UI built where the program builds it;
+and tkinter code calls <code>.pack()</code>, <code>.bind()</code>, <code>.title()</code> on things a translator cannot always see. So TK 4K grew a small run-time compatibility layer
+and the porter an <b>imperative mode</b> that keeps the program's own structure and swaps the names. Second pass: <b>10 of 10 run</b>.
+On 265 real files from GitHub the "review" grade went from 6 to 60 and the skipped pile fell from 238 to 126.</p>
+<img src="img/port_easy_moderate.png" style="width:100%" alt="The ten easy and moderate apps after porting">
+<p>Then the ten hardest components (Text, Canvas, Menu, Listbox, Combobox, Notebook, Radiobutton, Spinbox, dialogs, Treeview) were <b>hand-ported</b> to new native TK 4K widgets, one program each in <code>examples/hardest/</code>.
+Menus, tabs and the tree are drawn by Dear ImGui; the canvas keeps tkinter's item list and paints it through the draw list; dialogs are non-blocking pop-ups that take callbacks, including a small in-app file chooser.</p>
+<img src="img/hardest_ten.png" style="width:100%" alt="The ten hardest components, hand-ported to TK 4K">
+<p>Not done yet: Text colours and tags, editable combo boxes, canvas images, tree drag and drop, native OS dialogs, and real pack/grid size negotiation (it is an approximation).</p>
+<div style="break-inside:avoid"><h2>16. Ten more hard ones</h2>
+<p>A second batch of ten awkward tkinter programs (OptionMenu, Menubutton, PanedWindow, Text tags, canvas animation with tag_bind, validatecommand, key events, modal dialogs, Scale in a LabelFrame grid, Treeview tags) went through the porter. First pass: three placeholders, one false "unsafe" grade and five runtime crashes. After the fixes all ten run headless. Lessons: (1) positional constructor arguments were being dropped; (2) a method stubbed by aliasing must accept <code>*a, **k</code>; (3) the static grader and the runtime must share one list of supported methods; (4) "stored but not drawn" (tag_bind, tag_configure) is a different gap from "missing" and is logged, not hidden.</p></div>
+<div style="break-inside:avoid"><h2>17. Closing the gaps, and what the translator costs</h2>
+<p>The "not done" list from section 16 is now mostly done: canvas <code>tag_bind</code> fires (drag-and-drop works), images load from PNG, GIF and PPM with no extra library, Text tags draw in colour when the Text is read-only (log viewers, chat windows), the Combobox is editable like ttk's, and the Treeview has tag colours, multi-select and <code>move</code>/<code>identify_row</code> for drag-to-reorder. A third batch of ten hard programs then went through the porter:</p>
+<img src="img/batch_three.png" style="width:100%" alt="Batch three: ten hard tkinter programs ported to TK 4K">
+<p>First run: six fine, four crashes. After fixing those, all ten ran, but the screenshots showed two that were quietly wrong: the Notebook's tabs were off by one (a Frame made inside a Notebook is not a tab until <code>add()</code>), and a Text had been squeezed to a sliver. Lesson: <b>"runs" is not "works" - look at it.</b> Two crashes were name clashes, where tkinter's <code>Treeview.parent(iid)</code> and <code>Notebook.index(tab)</code> are methods but TK 4K already used those names for attributes.</p>
+<table><tr><th>Cost of the translator</th><th>Measured</th></tr>
+<tr><td>Porting a small app (once)</td><td>30 ms median; 37 MB for the porter process</td></tr>
+<tr><td>Porting the 1,541-file corpus</td><td>199 s, about 0.13 s per file</td></tr>
+<tr><td>Ported vs hand-written, memory</td><td>+0.3-0.6 MB</td></tr>
+<tr><td>Ported vs hand-written, CPU per frame</td><td>+0.4-0.7 ms (+7-12 %)</td></tr>
+<tr><td>Ported vs hand-written, start-up and idle</td><td>no difference</td></tr>
+<tr><td>TK 4K vs Tk 8.6 (the toolkit, not the porter)</td><td>+78 MB memory; 5.5 ms vs 0.1 ms per redraw (software renderer)</td></tr></table>
+<p class="small">2 vCPU container, Xvfb, software renderer; one-core runs gave the same picture. Not measured on a real 7th-gen i3.</p></div>
+<div style="break-inside:avoid"><h2>18. A porter that cannot be knocked over</h2>
+<p>Porting now runs each file in a separate worker process. We tested it by making the worker crash, freeze and eat memory on purpose: each time only that file was marked failed, with the reason, and the run carried on. A "still working" line every 5 seconds shows a slow machine is alive. A cheap check with Python's own parser skips files that only borrow tkinter's constants, and on 613 real files the results were byte-for-byte the same. One core: 132 s down to 118 s; two cores: 66 s.</p></div>
+<div style="break-inside:avoid"><h2>19. A real app, and a whole book</h2>
+<p>We stopped writing our own test programs and used other people's. First, <b>turtledemo</b>, the demo viewer that ships with Python (tkinter + turtle + idlelib). It cannot be ported at all: turtle and idlelib reach inside the live Tcl interpreter (<code>master.tk</code>), which TK 4K deliberately does not have. Our porter had been too polite and graded it "review"; it now spots 17 libraries of that kind, grades the file <b>unsafe</b>, and points to <code>python -m tk4k.classic</code>, which runs the unchanged program on real Tk with the modern look:</p>
+<img src="img/turtledemo_both.png" style="width:100%" alt="turtledemo on plain Tk (left) and with tk4k.classic (right)">
+<p class="small">Left: plain Tk 8.6. Right: the same unchanged program through <code>tk4k.classic</code>.</p>
+<p>Second, the 34 programs of <i>Tkinter By Example</i> (Dvlv, 2018): a to-do list, a point-and-click game, a pomodoro timer, a text editor with syntax colouring. First run: 13 started. Now 21 of the 24 full programs start (the rest are an abridged snippet, a notes file that is not even valid Python, and one more snippet). Five of the failures had <i>one</i> cause (<code>class Popup(tk.Toplevel)</code>), and file dialogs, which tkinter answers on the spot, now wait for the person in a nested event loop.</p>
+<img src="img/real_apps.png" style="width:100%" alt="Four book apps: real Tk on top, TK 4K below">
+<p>The best part was the side-by-side with real Tk. Both versions "ran", and the first TK 4K screenshots were quietly wrong in two ways: the game scene sat in the wrong place because the word <code>"center"</code> contains the letters <b>n</b> and <b>e</b> (our anchor test read it as north-east), and a timer label was missing because Tk accepts <code>textvar=</code> as a short form of <code>textvariable=</code> and we ignored it. Both are now fixed and tested. <b>Looking at the picture beat every assertion.</b> Still approximate: label background colours, some font sizes, sidebars made of nested frames, and vertical stretching of text boxes.</p></div>
+<div style="break-inside:avoid"><h2>20. A whole project, run and clicked</h2>
+<p>Next we took <i>Tkinter GUI Application Development Cookbook</i> (65 files across eight chapters, with modules that import each other) and treated it as a customer would. The whole folder went through the porter in <b>2 seconds</b> on two workers. Each ported program was run, photographed, and compared with the original on real Tk 8.6. Then a script clicked every button in every program. First pass: 56 of 65 started. Now 63 do (the other two are library files with no program in them), and the porter grades all 65 "review" where six were "unsafe".</p>
+<img src="img/cookbook_after.png" style="width:100%" alt="Six cookbook apps: real Tk above, TK 4K below">
+<p>What the six pictures show, top row first: a label that printed a <i>Python dictionary</i> instead of its text, because the porter treated <code>Label(self, **options)</code> as a positional argument; an <code>OptionMenu</code> whose choices arrived as one tuple (<code>*values</code>); a canvas that was smaller than Tk's and hid three of its four squares; a notebook whose "current tab" label never appeared because we did not fire <code>&lt;&lt;NotebookTabChanged&gt;&gt;</code> when the notebook first shows; a custom calendar that was <i>blank</i> because a widget made with no parent should join the one window (tkinter's "default root"); and form fields squashed to slivers inside a grid.</p>
+<p><b>The best lesson was about names.</b> Programs written for tkinter happily define their own <code>size</code>, <code>open</code>, <code>close</code> and <code>run</code>. TK 4K's own code used the same words, so a <code>Toplevel</code> with <code>def open(self)</code> crashed before it was built, <code>self.size = StringVar()</code> broke the window, and the common <code>def run(self): self.mainloop()</code> would have recursed forever. Library code now calls private names only. The clicking script paid for itself too: it found a crash in a callback that no screenshot could show.</p>
+<p class="small">Still approximate: label and frame colours, fonts set with <code>option_add</code>, <code>place()</code>, grid spans, Spinbox <code>values=</code>, and windows that shrink to fit in Tk but keep a fixed size here. Not measured on a GPU, Windows, a Mac or a real 7th-gen i3.</p></div>
+<div style="break-inside:avoid"><h2>21. Forty more awkward components</h2>
+<p>After two real projects we wrote our own torture test: <b>40 tiny programs</b>, each leaning on one corner of tkinter that real code uses and toolkits forget: Text search and marks and undo, Canvas arcs and scrolling, grid spans, <code>place()</code>, Scale resolution, nested paned windows, <code>wait_variable</code>, thread-and-queue, <code>simpledialog.Dialog</code> subclasses, a scrolling frame. The whole folder ported in about <b>one second</b>. Then we ran every program and clicked every button.</p>
+<p><b>First run:</b> 3 programs did not start, 20 of 40 raised errors (30 in all: 27 missing methods, a bad Listbox index, two unmapped font names), and 10 were graded "unsafe". <b>After fixes:</b> nothing unsafe, everything starts, 125 buttons clicked, one error left, and it is an honest one: a static frame forgot its <code>name=</code>, so <code>nametowidget(".holder.lab")</code> cannot find it.</p>
+<img src="img/batch5.png" style="width:100%" alt="Five rows: real Tk, TK 4K first run, TK 4K after fixes">
+<p class="small">Five of the forty, left to right: real Tk 8.6, TK 4K on the first run, TK 4K after the fixes (canvas arcs, Scale resolution, Check/Radio values, a composite widget, a scrolling frame).</p>
+<p><b>The best bugs were the quiet ones.</b> Six programs ran without a single error and were still wrong in the picture: a Checkbutton ignored its on/off values, widgets were drawn in creation order instead of pack order (a label appeared after its entry), a Scale ignored its step, a Canvas did not know "lightgreen", a canvas that holds windows was forced to be at least 260 pixels tall (a scrolling frame was twice the height it should be), and a paned window ignored its orientation.</p>
+<p><b>Two lessons for anyone building a toolkit.</b> First, a flag that lives in native code is global: quitting a window that had never started set a quit flag that ended a <i>different</i> window's wait, and it showed up only as a hang in the test suite after other tests had run. Second, the name-clash lesson came back a fourth time: our dialog stored its owner in an attribute called <code>_win</code>, which hid the method of the same name, so waiting on a variable inside a popup failed. Library internals now use names no user program would pick.</p>
+<p class="small">Still approximate: <code>place()</code> layout, vertical Scales and tick labels, <code>ttk.Style</code>, windows embedded in Text, font changes, Spinbox <code>values=</code>, scroll regions on plain canvases, smooth lines, non-convex polygon fills, windows that shrink to fit, grid spans. Not measured on a GPU, Windows, a Mac or a real 7th-gen i3. Suites: 245 passed on Python 3.12 with Tk, 237 on 3.13 without it.</p></div>
+<div style="break-inside:avoid"><h2>22. Seeing problems coming</h2>
+<p>Five rounds of porting had a pattern. Programs broke on a tkinter method TK 4K did not have, on a method that took its arguments differently, on a name the program used that TK 4K also used for itself, on bindings that silently never fired, and on calls into Tcl. So this round asked two things: can TK 4K <i>survive</i> what it cannot do, and can the porter <i>say so before the program runs</i>?</p>
+<p><b>Surviving.</b> We generated a table of every method real tkinter has (439 names). A tkinter method TK 4K lacks no longer crashes the program: it is skipped, logged once, and returns something harmless (0 for <code>winfo_*</code>, an empty tuple for lists). A typo still raises, exactly as before. Then we ranked the missing methods by how often ~1,700 real files call them and built the top ones properly: right-click menus, hover effects (<code>&lt;Enter&gt;</code>/<code>&lt;Leave&gt;</code>), drags, focus events, a <code>root.update()</code> that really runs a game loop, Menu <code>entryconfig(state="disabled")</code>, Spinbox lists, and forty more.</p>
+<p><b>Predicting.</b> The porter now reads each program a second time with Python's own parser (about 3 ms a file), works out which variable holds which widget, and checks every call against what TK 4K has, including whether the <i>arguments</i> would fit. Every finding gets a line number, a code and a hint; mistakes that fail in tkinter too (<code>x = Label(...).pack()</code> then using <code>x</code>, <code>time.sleep</code> in a button) are flagged as advice.</p>
+<img src="img/heldout.png" style="width:100%" alt="Bar chart: 194 unseen programs, 0.5.4 versus 0.5.5">
+<p class="small">194 tkinter programs from a popular YouTube course that this project had never seen, with the predictions written before anything ran. The 0.5.4 numbers come from the released wheel in its own environment.</p>
+<p><b>The honest score.</b> On first contact the porter predicted 4 of the 11 problems that were TK 4K's fault (36 %). Every miss was about the <i>shape</i> of a call, not a missing feature: <code>resizable(width=False, height=False)</code>, a Treeview item id given as the number 0 (tkinter turns ids into strings), a Listbox index given as a tuple, <code>Grid.columnconfigure(root, ...)</code>. That is why the signature check exists. Run over 900 tkinter files it found five more mismatches in eight seconds. Two kinds of advice were embarrassingly noisy: "no mainloop" was wrong 11 times out of 11 (the programs called a bare <code>mainloop()</code>), and "<code>x</code> is None" fired 85 times for two real uses, both inside comments. Both now say nothing on the same files.</p>
+<p><b>Names, a fifth time.</b> TK 4K widgets keep state in attributes tkinter widgets do not have. A program's <code>class Editor(tk.Frame)</code> with <code>self.text = tk.Text(self)</code> would have given the frame a title, and <code>self.error = "..."</code> in a <code>Tk</code> subclass would have stopped the main loop. The porter now finds such names by asking TK 4K's own classes, and renames them inside that class. And reading the code for this round turned up one more quiet bug: <code>root.attributes("-topmost", True)</code> had never worked, because an alias line further down replaced it with a do-nothing.</p>
+<p class="small">A second unseen collection (46 programs) was only read, not run: it includes scripts that should not be executed unread, and the session's safety check stopped that run. Reading it still found two porter bugs (a program's own <code>global ROUND</code> rewritten as a tkinter constant, and <code>tk.Canvas</code> subclasses). So the improved predictor's score on fresh code is <b>not yet measured</b>. Not measured either: a real GPU, Windows, a Mac, a real 7th-gen i3.</p></div>
+<div style="break-inside:avoid"><h2>23. Asking real Tk</h2>
+<p>Judging a toolkit by eye is slow, so we stopped. Real tkinter is installed here, so it can simply be asked. The <b>differential hunt</b> builds the same widget in real Tk and in TK 4K, makes the same calls in both (typical arguments, accidental ones, and sequences read from 4,595 real program files without running them) and compares what comes back, what raises and what the widget holds afterwards. It checks 2,649 sequences in four seconds, then ranks each difference by how many programs make that call.</p>
+<img src="img/diffhunt.png" style="width:100%" alt="Bar chart: differences from real tkinter per widget, 0.5.5 versus 0.5.6">
+<p class="small">71 differences before, 27 after, on the same sequences; the fixes were made against them, so this is not a held-out score. 137 more were by design (layout, timer ids) and sit on a list with a reason each.</p>
+<p>The surprises were old ones nobody had seen: <code>Text.get("1.0","end")</code> never had tkinter's trailing newline; a missing Treeview item raised <code>KeyError</code> where tkinter raises <code>TclError</code>, which is the one programs catch; <code>get(SEL_FIRST, SEL_LAST)</code> never raised, so every "nothing selected" branch silently never ran; Scale did not snap to whole numbers. Two of our own tests had been written to the wrong answer and were corrected. Details: docs/DIFFHUNT.md.</p></div>
+<div style="break-inside:avoid"><h2>24. With thanks</h2>
+<p>Sections 19 to 23 used the programs of <i>Tkinter By Example</i> by Dvlv and <i>Tkinter GUI Application Development Cookbook</i> (Packt, MIT-licensed code repository), and Python's own turtledemo, the tkinter course files of Codemy.com (John Elder) and the geekcomputers/Python collection: read, run and compared, never copied into this project. Thank you to their authors.</p>
+<p>TK 4K stands on decades of work by people far smarter than the person writing this. Tcl and Tk were created by <b>John Ousterhout</b> and are kept alive by the <b>Tcl Core Team</b>. tkinter was written by <b>Steen Lumholt</b> and <b>Guido van Rossum</b>, documented by <b>Fredrik Lundh</b>, and looked after by many maintainers since. <b>Omar Cornut</b> built Dear ImGui and the <b>SDL team</b> built SDL. Every one of them gave up time and sleep so the rest of us could build things. TK 4K only exists because they did. It is not affiliated with Tcl/Tk.</p>
+<p>The author's own contribution is a little over a thousand lines of glue, and a firm belief that Python is written in snake hisses rather than binary. Any bugs are mine; the good ideas are theirs.</p>
+<p class="small">Licences of everything bundled are in THIRD_PARTY_NOTICES.md. Prior art checked (Dear PyGui, imgui-bundle, pyimgui) is described in docs/RESEARCH_NOTES.md; statements about other toolkits that were not re-checked are marked as such there.</p>
+</div>
+</body></html>

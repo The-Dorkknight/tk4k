@@ -1,0 +1,266 @@
+file,grade,translated,approximations,todo,first_issue
+Dvlv_Tkinter-By-Example/Code/Chapter1-1.py,review,1,2,0,
+Dvlv_Tkinter-By-Example/Code/Chapter1-2.py,review,1,3,0,
+Dvlv_Tkinter-By-Example/Code/Chapter2-1.py,review,3,5,0,
+Dvlv_Tkinter-By-Example/Code/Chapter2-2.py,review,7,6,0,
+Dvlv_Tkinter-By-Example/Code/Chapter2-3-abridged.py,review,1,3,0,
+Dvlv_Tkinter-By-Example/Code/Chapter2-3.py,review,6,3,0,
+Dvlv_Tkinter-By-Example/Code/Chapter3-1.py,review,7,7,0,
+Dvlv_Tkinter-By-Example/Code/Chapter3-2.py,review,12,11,0,
+Dvlv_Tkinter-By-Example/Code/Chapter3-3-ttk.py,unsafe,13,12,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter3-3.py,unsafe,13,15,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter4-1.py,unsafe,8,17,5,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter4-2-abridged.py,unsafe,12,34,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter4-2.py,unsafe,17,41,7,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter5-1.py,unsafe,10,16,4,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter5-2.py,unsafe,10,16,4,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter5-3.py,unsafe,22,34,9,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter6-1.py,unsafe,4,3,8,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter6-2.py,unsafe,4,3,8,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter6-3-abridged.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+Dvlv_Tkinter-By-Example/Code/Chapter6-3.py,unsafe,14,16,9,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter7-1.py,review,6,19,0,
+Dvlv_Tkinter-By-Example/Code/Chapter7-2-abridged.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+Dvlv_Tkinter-By-Example/Code/Chapter7-2-old.py,review,8,20,0,
+Dvlv_Tkinter-By-Example/Code/Chapter7-2.py,unsafe,11,21,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+Dvlv_Tkinter-By-Example/Code/Chapter7-3.py,unsafe,13,12,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+ParthJadhav_Tkinter-Designer/gui/gui.py,unsafe,11,56,4,place() has no TK 4K equivalent yet: widget put in normal flow
+ParthJadhav_Tkinter-Designer/tkdesigner/template.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+TomSchimansky_CustomTkinter/examples/complex_example.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+TomSchimansky_CustomTkinter/examples/example_background_image.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+TomSchimansky_CustomTkinter/examples/image_example.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+TomSchimansky_CustomTkinter/examples/scrollable_frame_example.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+TomSchimansky_CustomTkinter/examples/simple_example.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+TomSchimansky_TkinterMapView/examples/load_offline_tiles.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+TomSchimansky_TkinterMapView/examples/map_view_demo.py,unsafe,8,7,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+TomSchimansky_TkinterMapView/examples/map_view_marker_example.py,review,0,1,0,
+TomSchimansky_TkinterMapView/examples/map_view_marker_icon_images.py,review,0,1,0,
+TomSchimansky_TkinterMapView/examples/map_view_polygon_example.py,review,0,1,0,
+TomSchimansky_TkinterMapView/examples/map_view_simple_example.py,review,0,1,0,
+TomSchimansky_TkinterMapView/examples/map_with_customtkinter.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+TomSchimansky_TkinterMapView/examples/map_with_offline_tiles.py,review,0,1,0,
+israel-dryer_ttkbootstrap/docs/conf.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/docs/screenshots/dialogs.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/docs/screenshots/scrollable.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/docs/scripts/theme_gallery.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/examples/color_states_preview.py,review,1,1,0,
+israel-dryer_ttkbootstrap/examples/icon_preview.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/examples/recolor_assets_preview.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/gallery/back_me_up.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/gallery/file_search_engine.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/gallery/magic_mouse.py,unsafe,0,1,8,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/gallery/text_reader.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/__init__.py,unsafe,0,1,16,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/src/ttkbootstrap/constants.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/dialogs/base.py,unsafe,0,1,7,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/src/ttkbootstrap/dialogs/colorchooser.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/dialogs/colordropper.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/dialogs/datepicker.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/dialogs/filedialog.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/dialogs/fontdialog.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/dialogs/message.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/dialogs/query.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/internal/busy.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/internal/configure_delegation.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/internal/positioning.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/internal/publisher.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/internal/wheel.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/localization/api.py,unsafe,0,1,5,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/src/ttkbootstrap/menu.py,unsafe,0,1,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/bootstyle.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/button.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/calendar.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/combobox.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/floodgauge.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/labelframe.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/menubutton.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/progressbar.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/scrollbar.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/separator.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/sizegrip.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/spinbox.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/toggle.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/toolbutton.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders/treeview.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders_tk.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/builders_ttk.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/engine.py,unsafe,0,1,5,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/icons.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/layout.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/style/scaling.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/utils/fonts.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/utils/scaling.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/validation.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/widgets/__init__.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/widgets/dateentry.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/widgets/floodgauge.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/widgets/labeledscale.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/widgets/meter.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/widgets/scrolled.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/widgets/tableview.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/widgets/toast.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/widgets/tooltip.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/src/ttkbootstrap/window.py,unsafe,0,1,28,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/src/ttkcreator/__main__.py,unsafe,1,1,4,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/tests/conftest.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/test_busy_api.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/test_configure_delegation.py,unsafe,1,1,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/tests/test_dialogs_api.py,unsafe,0,1,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/tests/test_durable_style_options.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/test_filedialog_api.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/test_fonts_api.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/test_icon_theme.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/test_labeledscale_tooltip_api.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/test_menu_api.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/test_mixin_api.py,unsafe,4,3,7,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/tests/test_scaling.py,review,1,1,0,
+israel-dryer_ttkbootstrap/tests/test_scroll_events.py,unsafe,1,1,6,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/tests/test_widget_catalog_coverage.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/test_widget_stubs.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/widget_styles/test_button_family.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tests/widgets/test_lifecycle.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tools/bench_scrollbar.py,unsafe,3,1,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+israel-dryer_ttkbootstrap/tools/generate_style_reference.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tools/generate_widget_stubs.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tools/report_tk_build.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+israel-dryer_ttkbootstrap/tools/verify_positioning.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+pmgagne_tkinterdnd2/demos/demo_canvas.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+pmgagne_tkinterdnd2/demos/demo_files_and_text.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+pmgagne_tkinterdnd2/demos/demo_megawidgets.py,skipped,0,0,2,scrolledtext.ScrolledText is not in TK 4K yet: `text` replaced by a placeholder
+pmgagne_tkinterdnd2/demos/demo_simple_text.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+pmgagne_tkinterdnd2/docs/conf.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+pmgagne_tkinterdnd2/hook-tkinterdnd2.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+pmgagne_tkinterdnd2/setup.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+pmgagne_tkinterdnd2/tests/test_tkinterdnd2.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+pmgagne_tkinterdnd2/tkinterdnd2/TkinterDnD.py,unsafe,0,1,17,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/autocomplete_w.py,review,3,3,0,
+stdlib/idlelib/browser.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+stdlib/idlelib/calltip_w.py,review,3,7,0,
+stdlib/idlelib/codecontext.py,review,2,3,0,
+stdlib/idlelib/colorizer.py,review,2,1,0,
+stdlib/idlelib/config.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+stdlib/idlelib/config_key.py,unsafe,18,12,3,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/configdialog.py,unsafe,107,52,7,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/debugger.py,review,24,9,0,
+stdlib/idlelib/debugobj.py,review,1,1,0,
+stdlib/idlelib/dynoption.py,unsafe,2,1,3,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/editor.py,unsafe,8,12,4,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/filelist.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+stdlib/idlelib/format.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+stdlib/idlelib/grep.py,review,5,1,0,
+stdlib/idlelib/help.py,unsafe,3,2,7,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/help_about.py,unsafe,21,29,3,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/iomenu.py,unsafe,2,10,7,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/macosx.py,unsafe,3,5,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/multicall.py,unsafe,1,1,5,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/outwin.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+stdlib/idlelib/percolator.py,review,4,1,0,
+stdlib/idlelib/pyshell.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+stdlib/idlelib/query.py,unsafe,12,17,9,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/redirector.py,review,2,1,0,
+stdlib/idlelib/replace.py,review,4,2,0,
+stdlib/idlelib/run.py,unsafe,0,2,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/runscript.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+stdlib/idlelib/scrolledlist.py,review,5,4,0,
+stdlib/idlelib/search.py,review,4,2,0,
+stdlib/idlelib/searchbase.py,unsafe,10,3,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/searchengine.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+stdlib/idlelib/sidebar.py,unsafe,7,4,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/squeezer.py,unsafe,1,3,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/stackviewer.py,review,2,1,0,
+stdlib/idlelib/statusbar.py,unsafe,5,3,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/textview.py,unsafe,3,6,4,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/tooltip.py,review,6,6,0,
+stdlib/idlelib/tree.py,unsafe,9,12,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/undo.py,review,5,1,0,
+stdlib/idlelib/window.py,unsafe,0,1,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/idlelib/zoomheight.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+stdlib/turtle.py,unsafe,3,1,12,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+stdlib/turtledemo/__main__.py,unsafe,15,25,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/misc/ExTextKatse.py,safe,0,0,0,
+thonny_thonny/misc/aqua.py,review,3,4,0,
+thonny_thonny/misc/blocks_katse.py,unsafe,3,3,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/misc/can.py,review,1,1,0,
+thonny_thonny/misc/colors.py,review,2,3,0,
+thonny_thonny/misc/filedlg.py,unsafe,3,0,1,tkinter.filedialog.asksaveasfilename(...) is not supported yet: replaced by ui.unsupported(...)
+thonny_thonny/misc/fullscreen.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/misc/gridkatse.py,review,2,3,0,
+thonny_thonny/misc/katse.py,review,2,1,0,
+thonny_thonny/misc/kbd.py,review,1,1,0,
+thonny_thonny/misc/listboxkatse.py,review,2,5,0,
+thonny_thonny/misc/mebu.py,unsafe,4,0,2,ttk.Menubutton is not in TK 4K yet: `mb` replaced by a placeholder
+thonny_thonny/misc/menukatse.py,review,2,4,0,
+thonny_thonny/misc/notebook_katse.py,review,4,2,0,
+thonny_thonny/misc/stipple.py,review,1,1,0,
+thonny_thonny/misc/style_katse.py,review,4,1,0,
+thonny_thonny/misc/text_katse.py,review,1,1,0,
+thonny_thonny/misc/thre.py,safe,0,0,0,
+thonny_thonny/misc/treeview.py,review,2,1,0,
+thonny_thonny/misc/widget_wraps.py,review,5,1,0,
+thonny_thonny/misc/windark.py,review,3,1,0,
+thonny_thonny/thonny/base_file_browser.py,unsafe,17,21,8,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/codeview.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/config.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/config_ui.py,unsafe,20,7,20,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/custom_notebook.py,unsafe,6,5,37,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/dnd.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/editor_helpers.py,unsafe,0,1,4,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/editors.py,unsafe,1,16,4,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/export.py,review,4,1,0,
+thonny_thonny/thonny/first_run.py,unsafe,6,4,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/gridtable.py,unsafe,8,7,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/main.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/memory.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/misc_utils.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/about.py,review,4,6,0,
+thonny_thonny/thonny/plugins/ast_view.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/autocomplete.py,unsafe,1,4,4,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/backend/dock_user_windows_backend.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/backend/matplotlib_backend.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/backend_config_page.py,unsafe,9,5,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/base_ui_themes.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/birdseye_frontend.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/calltip.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/chat.py,unsafe,4,2,6,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/commenting_indenting.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/cpython_backend/cp_back.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/cpython_frontend/cp_front.py,review,6,3,0,
+thonny_thonny/thonny/plugins/cpython_ssh/cps_front.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/debugger.py,unsafe,3,2,4,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/event_logging.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/files.py,unsafe,0,5,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/find_replace.py,unsafe,13,7,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/general_config_page.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/github_copilot.py,review,4,2,0,
+thonny_thonny/thonny/plugins/goto_definition.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/heap.py,review,1,6,0,
+thonny_thonny/thonny/plugins/help/__init__.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/highlight_names.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/locals_marker.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/micropython/base_flashing_dialog.py,unsafe,7,1,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/micropython/esptool_dialog.py,unsafe,6,5,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/micropython/mp_front.py,review,9,7,0,
+thonny_thonny/thonny/plugins/object_inspector.py,unsafe,7,7,3,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/openai.py,review,3,2,0,
+thonny_thonny/thonny/plugins/outline.py,unsafe,1,2,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/pi/__init__.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/pip_gui.py,unsafe,13,15,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/problems.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/remove_old_data_dir.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/replayer.py,unsafe,7,5,5,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/plugins/shell_macro.py,review,7,3,0,
+thonny_thonny/thonny/plugins/statement_boxes.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/theme_and_font_config_page.py,review,12,14,0,
+thonny_thonny/thonny/plugins/thonny_folders.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/todo_view.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/plugins/uv/uv_front.py,review,1,1,0,
+thonny_thonny/thonny/plugins/variables.py,review,2,3,0,
+thonny_thonny/thonny/rst_utils.py,unsafe,2,9,1,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/running.py,skipped,0,0,1,no tkinter Tk() window found at module level; nothing translated (try python -m tk4k.classic for the skin only)
+thonny_thonny/thonny/shell.py,unsafe,11,11,3,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/test/plugins/test_locals_marker.py,review,1,1,0,
+thonny_thonny/thonny/tktextext.py,unsafe,5,7,14,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/ui_utils.py,unsafe,40,26,54,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/venv_dialog.py,review,10,7,0,
+thonny_thonny/thonny/workbench.py,unsafe,15,16,40,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"
+thonny_thonny/thonny/workdlg.py,unsafe,10,13,2,"imperative mode: the program's structure is kept; pack/grid are interpreted at run time (side, fill, row, column, column"

@@ -1,0 +1,112 @@
+{
+ "tk4k": "0.2.0",
+ "source": "/home/claude/tk4k/docs/research/porting-tool/examples/classic_widgets.py",
+ "grade": "unsafe",
+ "translated_items": 20,
+ "todo": 8,
+ "approximations": 12,
+ "error": null,
+ "notes": [
+  {
+   "level": "todo",
+   "line": 21,
+   "msg": "Spinbox is not in TK 4K yet: `people` replaced by a placeholder"
+  },
+  {
+   "level": "todo",
+   "line": 29,
+   "msg": "Radiobutton is not in TK 4K yet: anonymous widget replaced by a placeholder"
+  },
+  {
+   "level": "todo",
+   "line": 30,
+   "msg": "Radiobutton is not in TK 4K yet: anonymous widget replaced by a placeholder"
+  },
+  {
+   "level": "todo",
+   "line": 52,
+   "msg": "Listbox is not in TK 4K yet: `history` replaced by a placeholder"
+  },
+  {
+   "level": "todo",
+   "line": 53,
+   "msg": "Scrollbar is not in TK 4K yet: `sb` replaced by a placeholder"
+  },
+  {
+   "level": "todo",
+   "line": 57,
+   "msg": "Menu is not in TK 4K yet: `menubar` replaced by a placeholder"
+  },
+  {
+   "level": "todo",
+   "line": 58,
+   "msg": "Menu is not in TK 4K yet: `m` replaced by a placeholder"
+  },
+  {
+   "level": "approx",
+   "line": 58,
+   "msg": "m: parent 'menubar' is not a TK 4K container; moved to the window"
+  },
+  {
+   "level": "approx",
+   "line": 10,
+   "msg": "pack fill= approximated (TK 4K rows/columns size children themselves)"
+  },
+  {
+   "level": "approx",
+   "line": 50,
+   "msg": "pack fill= approximated (TK 4K rows/columns size children themselves)"
+  },
+  {
+   "level": "approx",
+   "line": 50,
+   "msg": "pack expand= approximated (TK 4K rows/columns size children themselves)"
+  },
+  {
+   "level": "approx",
+   "line": 9,
+   "msg": "Label option font= dropped (TK 4K theme decides)"
+  },
+  {
+   "level": "approx",
+   "line": 32,
+   "msg": "Label option font= dropped (TK 4K theme decides)"
+  },
+  {
+   "level": "approx",
+   "line": 52,
+   "msg": "pack fill= approximated (TK 4K rows/columns size children themselves)"
+  },
+  {
+   "level": "approx",
+   "line": 52,
+   "msg": "pack expand= approximated (TK 4K rows/columns size children themselves)"
+  },
+  {
+   "level": "approx",
+   "line": 53,
+   "msg": "pack fill= approximated (TK 4K rows/columns size children themselves)"
+  },
+  {
+   "level": "approx",
+   "line": 53,
+   "msg": "bottom/right-packed widgets come after the others; not pinned to the far edge yet"
+  },
+  {
+   "level": "approx",
+   "line": 39,
+   "msg": "messagebox.showerror became a toast (it no longer waits for OK)"
+  },
+  {
+   "level": "approx",
+   "line": 0,
+   "msg": "bill.insert(...) became a full text assignment"
+  },
+  {
+   "level": "todo",
+   "line": 62,
+   "msg": "root.config(...) is not supported yet: replaced by ui.unsupported(...)"
+  }
+ ],
+ "report": "TK4K1-PDNHLUGBNLBTADAG4BLQT73JAMIWNF3WRWPWDPNUY5JIVE5YTEQ3HDHNNQO2L326MWDUCYF3ZCQM7FXQP7BSPDBC3AMGDUENGZT57HN7PQ73RESBFAYLU2NU3I2GXAUDHEPFDODHSFB7JIPFNMKR3R6RQG2CE5NCL7PNXXTTHOK4EQNM7HPVMLYLPPZ3TTDD37S6J5ANLLVYKH52YTR5RWSU4VLHBNOATUFVH5JBIVOPB5IPST3HNUKOZSS64OC47TYFJV7VGNUDG3Z4CGXDANYMZH3PE32MEHNYXGYTTGPZT3KPMSE6LDWS675QGOLCMPKA"
+}

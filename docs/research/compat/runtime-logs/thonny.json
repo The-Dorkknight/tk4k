@@ -1,0 +1,59 @@
+{
+ "seconds": 8.01,
+ "calls": 28,
+ "distinct_commands": 17,
+ "commands": {
+  "grid configure": 7,
+  "create ttk::label": 3,
+  "wm protocol": 2,
+  "grid rowconfigure": 2,
+  "create ttk::combobox": 2,
+  "ttk::setTheme": 1,
+  "wm title": 1,
+  "create ttk::frame": 1,
+  "grid columnconfigure": 1,
+  "image create": 1,
+  "trace add": 1,
+  "create ttk::button": 1,
+  "winfo reqwidth": 1,
+  "winfo reqheight": 1,
+  "winfo screenwidth": 1,
+  "winfo screenheight": 1,
+  "wm geometry": 1
+ },
+ "widget_classes": {
+  "ttk::label": 3,
+  "ttk::combobox": 2,
+  "ttk::frame": 1,
+  "ttk::button": 1
+ },
+ "options": {
+  "-row": 7,
+  "-column": 7,
+  "-sticky": 7,
+  "-pady": 5,
+  "-weight": 3,
+  "-text": 3,
+  "-padx": 3,
+  "-exportselection": 2,
+  "-textvariable": 2,
+  "-state": 2,
+  "-height": 2,
+  "-width": 2,
+  "-values": 2,
+  "-file": 1,
+  "-image": 1,
+  "-rowspan": 1,
+  "-command": 1
+ },
+ "api": {
+  "createcommand": 6,
+  "getint": 4,
+  "getvar": 2,
+  "globalsetvar": 2,
+  "mainloop": 1
+ },
+ "eval_heads": {},
+ "target": "thonny",
+ "error": null
+}

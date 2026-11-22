@@ -1,0 +1,17 @@
+TK 4K
+Copyright 2026 Matthew Armstrong
+
+This product includes software developed by Matthew Armstrong (https://github.com/The-Dorkknight).
+If you redistribute TK 4K, or a work derived from it, keep this NOTICE file (Apache License 2.0, section 4(d)).
+
+TK 4K is an independent project. It is not affiliated with, or endorsed by, the Tcl Core Team,
+the Python Software Foundation, the Dear ImGui project or the SDL project.
+
+It stands on the work of people far smarter than its author:
+  - Tcl/Tk: John Ousterhout and the Tcl Core Team
+  - tkinter: Steen Lumholt, Guido van Rossum, Fredrik Lundh and many maintainers
+  - Dear ImGui: Omar Cornut and contributors
+  - SDL: Sam Lantinga and the SDL contributors
+  - nanobind: Wenzel Jakob
+  - Inter (the bundled font): The Inter Project Authors
+See THIRD_PARTY_NOTICES.md for licences.

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "nanobind>=2.0"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "tk4k"
+version = "0.5.6"
+description = "TK 4K: a small, modern, Tk-shaped GUI toolkit for Python (SDL3 + Dear ImGui, ~0% CPU when idle)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+authors = [{ name = "Matthew Armstrong" }]
+keywords = ["gui", "tkinter", "tk", "imgui", "sdl3", "toolkit"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: User Interfaces",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: C++",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/The-Dorkknight/tk4k"
+
+[project.optional-dependencies]
+test = ["pytest", "pillow", "libcst", "segno"]
+port = ["libcst>=1.1"]          # python -m tk4k.port (the tkinter -> TK 4K translator)
+qr = ["segno>=1.5"]             # QR error reports (optional; ErrCode is also picked up if installed)
+
+[project.scripts]
+tk4k-port = "tk4k.port.__main__:main"
+
+[tool.scikit-build]
+wheel.packages = ["src/tk4k"]
+wheel.py-api = "cp312"
+cmake.build-type = "Release"
+cmake.version = ">=3.26"
+sdist.include = ["third_party/imgui/**", "core/**"]
+sdist.exclude = [".git", "dist", "build"]
